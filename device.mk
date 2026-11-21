@@ -57,6 +57,9 @@ PRODUCT_PACKAGES += \
     WifiResDevice \
     LauncherOverlay
 
+# Sensors
+$(call soong_config_set_bool,moto_sensors,single_tap,true)
+
 # Screen
 TARGET_SCREEN_DENSITY := 400
 
